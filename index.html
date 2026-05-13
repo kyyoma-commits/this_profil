@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi Saya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hero-bar"></div>
+
+    <div id="main-content" class="container" title="Halaman Profil Mahasiswa">
+
+        <header class="profile-header">
+            <div class="avatar-wrapper">
+                <img src="ryy.jpg" alt="Foto Profil Saya" width="150" height="150" class="profile-img">
+                <div class="avatar-ring"></div>
+            </div>
+            <div class="header-text">
+                <h1>Muh. Rafly Purwana</h1>
+                <p class="nim-tag">NIM &nbsp;·&nbsp; 236250014</p>
+                <p class="tagline">Hobi : Fleksibel </p>
+                <p class="tagline">Mahasiswa : Palu, Sulawesi Tengah</p>
+            </div>
+        </header>
+
+        <div class="divider"><span>Biodata</span></div>
+
+        <table>
+            <tr>
+                <th>Nama</th>
+                <td>Muh. Rafly Purwana</td>
+            </tr>
+            <tr>
+                <th>Tanggal Lahir</th>
+                <td>Palu, 18 Maret 2005</td>
+            </tr>
+            <tr>
+                <th>Alamat</th>
+                <td>Jl. Kh. Dewantara</td>
+            </tr>
+            <tr>
+                <th>Email</th>
+                <td>raflypurwana@gmail.com</td>
+            </tr>
+        </table>
+
+        <div class="two-col">
+            <div class="card">
+                <h3>📍 Hobi</h3>
+                <ul>
+                    <li>Mendengarkan Musik</li>
+                    <li>Bermain Game</li>
+                    <li>Traveling</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🎯 Aktivitas Favorit</h3>
+                <ol>
+                    <li>Target Lulus Tepat Waktu</li>
+                    <li>Olahraga Pagi</li>
+                    <li>Eksperimen Kode</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="divider"><span>Formulir Kontak</span></div>
+
+        <form action="#" method="post">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="email@contoh.com" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Jenis Kelamin</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="Laki-laki">
+                        <span>Laki-laki</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="Perempuan">
+                        <span>Perempuan</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Pilihan Hobi</label>
+                <div class="checkbox-group">
+                    <label class="check-label">
+                        <input type="checkbox" name="hobi" value="Coding">
+                        <span>Coding</span>
+                    </label>
+                    <label class="check-label">
+                        <input type="checkbox" name="hobi" value="Gaming">
+                        <span>Gaming</span>
+                    </label>
+                    <label class="check-label">
+                        <input type="checkbox" name="hobi" value="Olahraga">
+                        <span>Olahraga</span>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit">SUBMIT &rarr;</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
